@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T04:53:38.501Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T00:11:47.850Z",
   "source": "https://www.artis.nl/nl/artis-park/dagagenda?activity=show",
   "shows": [
     {
@@ -24,14 +24,9 @@
       "endtime": "14:30"
     },
     {
-      "title": "Netwerk Aarde",
-      "starttime": "15:00",
-      "endtime": "15:30"
-    },
-    {
-      "title": "Tekens van leven",
-      "starttime": "16:00",
-      "endtime": "16:30"
+      "title": "Planetarium eerder gesloten",
+      "starttime": "14:00",
+      "endtime": "14:30"
     }
   ]
 }
