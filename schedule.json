@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T19:51:16.362Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T02:36:11.106Z",
   "source": "https://www.artis.nl/nl/artis-park/dagagenda?activity=show",
   "shows": [
     {
@@ -9,12 +9,12 @@
       "endtime": "11:25"
     },
     {
-      "title": "Gereserveerd Onderwijs",
+      "title": "Live: Water in het Heelal",
       "starttime": "12:00",
-      "endtime": "12:45"
+      "endtime": "12:30"
     },
     {
-      "title": "Planeet Sok",
+      "title": "Live: Expeditie Zonnestelsel",
       "starttime": "13:00",
       "endtime": "13:30"
     },
@@ -24,19 +24,14 @@
       "endtime": "14:30"
     },
     {
-      "title": "Netwerk Aarde",
+      "title": "Live: Expeditie Zonnestelsel",
       "starttime": "15:00",
       "endtime": "15:30"
     },
     {
-      "title": "Tekens van leven",
+      "title": "Live: Water in het Heelal",
       "starttime": "16:00",
       "endtime": "16:30"
-    },
-    {
-      "title": "Gereserveerd voor activiteit",
-      "starttime": "17:00",
-      "endtime": "18:00"
     }
   ]
 }
