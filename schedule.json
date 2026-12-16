@@ -1,8 +1,13 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T23:30:56.272Z",
+  "generatedAt": "2026-12-16T00:00:59.595Z",
   "source": "https://www.artis.nl/nl/artis-park/dagagenda?activity=show",
   "shows": [
+    {
+      "title": "Gereserveerd Onderwijs",
+      "starttime": "10:30",
+      "endtime": "11:00"
+    },
     {
       "title": "Planeet Sok",
       "starttime": "11:00",
