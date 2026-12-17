@@ -1,13 +1,8 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-16T23:30:46.947Z",
+  "generatedAt": "2026-12-17T00:01:02.487Z",
   "source": "https://www.artis.nl/nl/artis-park/dagagenda?activity=show",
   "shows": [
-    {
-      "title": "Gereserveerd Onderwijs",
-      "starttime": "10:30",
-      "endtime": "11:00"
-    },
     {
       "title": "Planeet Sok",
       "starttime": "11:00",
@@ -34,9 +29,9 @@
       "endtime": "15:30"
     },
     {
-      "title": "Tekens van leven",
-      "starttime": "16:00",
-      "endtime": "16:30"
+      "title": "Planetarium eerder gesloten",
+      "starttime": "15:00",
+      "endtime": "18:00"
     }
   ]
 }
