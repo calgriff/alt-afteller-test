@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T16:30:53.875Z",
+  "generatedAt": "2026-12-19T17:01:03.439Z",
   "source": "https://www.artis.nl/nl/artis-park/dagagenda?activity=show",
   "shows": [
     {
@@ -32,6 +32,26 @@
       "title": "Live: Water in het Heelal",
       "starttime": "16:00",
       "endtime": "16:30"
+    },
+    {
+      "title": "Donker in ARTIS Planetarium show",
+      "starttime": "18:30",
+      "endtime": "19:00"
+    },
+    {
+      "title": "Donker in ARTIS Planetarium show",
+      "starttime": "19:15",
+      "endtime": "19:45"
+    },
+    {
+      "title": "Donker in ARTIS Planetarium show",
+      "starttime": "20:00",
+      "endtime": "20:30"
+    },
+    {
+      "title": "Donker in ARTIS Planetarium show",
+      "starttime": "20:45",
+      "endtime": "21:15"
     }
   ]
 }
