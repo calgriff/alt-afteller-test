@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T12:30:55.574Z",
+  "generatedAt": "2026-12-31T13:01:03.268Z",
   "source": "https://www.artis.nl/nl/artis-park/dagagenda?activity=show",
   "shows": [
     {
@@ -27,11 +27,6 @@
       "title": "Tekens van leven",
       "starttime": "15:00",
       "endtime": "15:30"
-    },
-    {
-      "title": "Live: Water in het Heelal",
-      "starttime": "16:00",
-      "endtime": "16:30"
     }
   ]
 }
