@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T12:30:50.309Z",
+  "generatedAt": "2027-01-02T13:00:56.051Z",
   "source": "https://www.artis.nl/nl/artis-park/dagagenda?activity=show",
   "shows": [
     {
@@ -25,11 +25,6 @@
     },
     {
       "title": "Live: Expeditie Zonnestelsel",
-      "starttime": "15:00",
-      "endtime": "15:30"
-    },
-    {
-      "title": "Tekens van leven",
       "starttime": "15:00",
       "endtime": "15:30"
     },
