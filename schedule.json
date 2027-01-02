@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-01T23:30:49.733Z",
+  "generatedAt": "2027-01-02T00:01:01.110Z",
   "source": "https://www.artis.nl/nl/artis-park/dagagenda?activity=show",
   "shows": [
     {
@@ -14,7 +14,7 @@
       "endtime": "12:30"
     },
     {
-      "title": "Planeet Sok",
+      "title": "Live: Expeditie Zonnestelsel",
       "starttime": "13:00",
       "endtime": "13:30"
     },
@@ -24,7 +24,7 @@
       "endtime": "14:30"
     },
     {
-      "title": "Netwerk Aarde",
+      "title": "Live: Expeditie Zonnestelsel",
       "starttime": "15:00",
       "endtime": "15:30"
     },
@@ -34,9 +34,29 @@
       "endtime": "15:30"
     },
     {
-      "title": "Tekens van leven",
+      "title": "Live: Water in het Heelal",
       "starttime": "16:00",
       "endtime": "16:30"
+    },
+    {
+      "title": "Donker in ARTIS Planetarium show",
+      "starttime": "18:30",
+      "endtime": "19:00"
+    },
+    {
+      "title": "Donker in ARTIS Planetarium show",
+      "starttime": "19:15",
+      "endtime": "19:45"
+    },
+    {
+      "title": "Donker in ARTIS Planetarium show",
+      "starttime": "20:00",
+      "endtime": "20:30"
+    },
+    {
+      "title": "Donker in ARTIS Planetarium show",
+      "starttime": "20:45",
+      "endtime": "21:15"
     }
   ]
 }
